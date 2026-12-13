@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>¡Gracias por tu pedido! · Zahra Elixir</title>
+<meta name="claude:search" content="Thank-you page shown after ordering Zahra Elixir oil, with the order number and next steps.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#F4ECE1;color:#2A2A22;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;line-height:1.6}
+.box{background:#FFFDF9;border-radius:22px;padding:40px 30px;max-width:520px;text-align:center}
+h1{font-family:'Cormorant Garamond',Georgia,serif;color:#3E4A2F;font-size:2.6rem;margin:0 0 10px;line-height:1.1}
+.rule{width:56px;height:2px;background:#C9A45C;margin:16px auto 20px}
+.btn{display:inline-block;margin-top:18px;background:#2F7D4F;color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:999px}
+a.back{display:block;margin-top:16px;color:#5B6646}
+ol{text-align:left;color:#5B6646;padding-left:1.2em}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>¡Gracias por tu pedido!</h1>
+  <div class="rule"></div>
+  <p>Hemos recibido tu pedido <b id="oid"></b>. Te llegará una copia por email.</p>
+  <ol>
+    <li>Te escribimos en menos de 24 horas para confirmar la entrega y el pago (Bizum, transferencia o efectivo en mano).</li>
+    <li>Enviamos en 1–3 días laborables tras el pago, solo dentro de Canarias.</li>
+    <li>Truco: empieza con 2 gotas en las puntas, con el pelo húmedo.</li>
+  </ol>
+  <a class="btn" id="wa" href="https://ig.me/m/zahraelixir.official" target="_blank" rel="noopener">Escribir por Instagram</a>
+  <a class="back" href="index.html">Volver a Zahra Elixir</a>
+</div>
+<script>
+/* Same values as in index.html */
+const WHATSAPP_NUMBER = "";
+const META_PIXEL_ID = "";
+const GA4_ID = "";
+
+const oid=new URLSearchParams(location.search).get("o"); document.getElementById("oid").textContent = oid ? "n.º "+oid : "";
+
+// Count the purchase only if the visitor accepted cookies on the main page
+if(localStorage.getItem("ze_consent")==="yes" && !sessionStorage.getItem("ze_counted")){
+  sessionStorage.setItem("ze_counted","1");
+  const value = new URLSearchParams(location.search).get("v") || "22";
+  if(META_PIXEL_ID){
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init',META_PIXEL_ID); fbq('track','PageView'); fbq('track','Lead',{value:parseFloat(value),currency:'EUR'});
+  }
+  if(GA4_ID){
+    const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',GA4_ID);
+    gtag('event','generate_lead',{value:parseFloat(value),currency:'EUR'});
+  }
+}
+</script>
+</body>
+</html>
