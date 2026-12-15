@@ -8,3 +8,7 @@
 - Barber and beard: Nathon Oski https://unsplash.com/photos/grayscale-photography-of-person-holding-scissor-clipping-mans-beard-fE42nRlBcG8
 - Dropper on hand: Enecta https://unsplash.com/photos/person-holding-dropper-80wCkpt-IKE
 Bottle photos: Andrea's own (15 Dec 2026). Composites: the real bottle cut out and placed on the dunes and argan photos.
+- Blue Moroccan table with tagines (hero): Annie Spratt https://unsplash.com/photos/teal-plate-and-saucer-and-white-ceramic-case-4HSUiYYii38
+- Pink terrace table (three bottles): Annie Spratt https://unsplash.com/photos/selective-focus-photography-of-traditional-cups-on-coffee-table-D2AD9mCiYc0
+- White marble top (studio shot): H&CO https://unsplash.com/photos/white-marble-top-ONnKNBzGWJw
+(Sahara dunes and argan-trio composites no longer used on the page.)
