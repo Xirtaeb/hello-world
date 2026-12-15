@@ -83,8 +83,8 @@ header .btn{padding:10px 18px;font-size:.9rem}
 @media(min-width:760px){.uses{grid-template-columns:repeat(2,1fr)}}@media(min-width:1000px){.uses{grid-template-columns:repeat(4,1fr)}}
 .use{background:var(--sand);border-radius:20px;padding:26px}
 .use p{color:var(--olive-2)}
-.use .ic{width:92px;height:92px;display:block;margin-bottom:10px}
-.oil-ill{width:100%;max-width:300px;height:auto;display:block;margin:0 auto 6px}
+.use .ic{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block;margin-bottom:12px}
+.oil-ill{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block;margin:0 0 14px}
 .benefits{display:grid;gap:18px;margin-top:30px}@media(min-width:760px){.benefits{grid-template-columns:repeat(3,1fr)}}
 .ben{background:var(--white);border-radius:20px;padding:22px 24px}.ben h3{display:flex;align-items:center;gap:12px}.ben h3 img{width:54px;height:54px}
 .ben ul{margin:10px 0 0;padding-left:20px;color:var(--olive-2)}.ben li{margin:5px 0}
@@ -209,7 +209,7 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
     </div>
     <div class="photo">
       
-      <img src="img/hero.webp" alt="Botella de Zahra Elixir 30 ml, cristal ámbar con gotero negro">
+      <img src="img/hero.webp" alt="Frasco de Zahra Elixir 30 ml en las dunas del Sáhara">
     </div>
   </div>
 </section>
@@ -233,21 +233,21 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
     <p class="lead">Sin agua, sin conservantes, sin perfume. La lista de ingredientes completa cabe en una línea.</p>
     <div class="oils" style="text-align:left">
       <div class="card">
-        <img class="oil-ill" src="img/argan.svg" alt="Ilustración: rama de argán con frutos y nueces de argán" width="420" height="300">
+        <img class="oil-ill" src="img/foto-argan.webp" alt="Árbol de argán en Marruecos" width="900" height="675" loading="lazy">
         <div class="pct">83,33 %</div>
         <h3>Aceite de argán</h3>
         <p class="inci">Argania Spinosa Kernel Oil</p>
         <p>El aceite tradicional de Marruecos para el cuidado del cabello y la piel. Nutre, aporta brillo y deja una sensación suave, sin apelmazar si usas la cantidad justa.</p>
       </div>
       <div class="card">
-        <img class="oil-ill" src="img/higo.svg" alt="Ilustración: chumbera con higos chumbos y un higo abierto" width="420" height="300">
+        <img class="oil-ill" src="img/foto-higo.webp" alt="Chumbera con higos chumbos maduros" width="900" height="675" loading="lazy">
         <div class="pct">16,67 %</div>
         <h3>Aceite de semilla de higo chumbo</h3>
         <p class="inci">Opuntia Ficus-Indica Seed Oil</p>
         <p>Un aceite ligero y escaso: hace falta una gran cantidad de semillas de chumbera para obtener muy poco. Aporta una textura sedosa a la mezcla.</p>
       </div>
     </div>
-    <div class="photo square" style="max-width:560px;margin:30px auto 0"><img src="img/ingredientes.webp" alt="Etiqueta trasera: ingredientes INCI y modo de uso"></div>
+    <div class="photo" style="max-width:760px;margin:30px auto 0;aspect-ratio:30/23"><img src="img/argan-trio.webp" alt="Tres frascos de Zahra Elixir delante de un árbol de argán"></div>
   </div>
 </section>
 
@@ -258,25 +258,25 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
     <h2>Unas gotas, cuatro rituales</h2>
     <div class="uses">
       <div class="use">
-        <img class="ic" src="img/uso-cabello.svg" alt="" width="92" height="92">
+        <img class="ic" src="img/foto-cabello.webp" alt="Mano peinando un cabello largo y brillante" width="700" height="525" loading="lazy">
         <span class="drops">2–3 gotas</span>
         <h3>Cabello</h3>
         <p>Frota las gotas entre las palmas y aplica en medios y puntas, con el pelo seco o húmedo. Puntas más suaves y con brillo.</p>
       </div>
       <div class="use">
-        <img class="ic" src="img/uso-rostro.svg" alt="" width="92" height="92">
+        <img class="ic" src="img/foto-rostro.webp" alt="Mujer aplicando aceite con cuentagotas en el rostro" width="700" height="525" loading="lazy">
         <span class="drops">2 gotas</span>
         <h3>Rostro</h3>
         <p>Por la noche, sobre la piel limpia, con ligeros toques. Piel suave y con aspecto luminoso por la mañana.</p>
       </div>
       <div class="use">
-        <img class="ic" src="img/uso-barba.svg" alt="" width="92" height="92">
+        <img class="ic" src="img/foto-barba.webp" alt="Barbero cuidando una barba" width="700" height="525" loading="lazy">
         <span class="drops">2–4 gotas</span>
         <h3>Barba (para él)</h3>
         <p>Cada día, calienta unas gotas entre las palmas y masajea la barba y la piel de debajo. Barba más suave, nutrida y con brillo, sin sensación grasa.</p>
       </div>
       <div class="use">
-        <img class="ic" src="img/uso-unas.svg" alt="" width="92" height="92">
+        <img class="ic" src="img/foto-unas.webp" alt="Gotas de aceite sobre la mano" width="700" height="525" loading="lazy">
         <span class="drops">1 gota por uña</span>
         <h3>Uñas y cutículas</h3>
         <p>Masajea una gota en cada cutícula. Cutículas más suaves y uñas con mejor aspecto.</p>
@@ -295,12 +295,12 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
     <h2>Todo lo que hace un solo frasco</h2>
     <div class="rule"></div>
     <div class="benefits" style="text-align:left">
-      <div class="ben"><h3><img src="img/uso-cabello.svg" alt="">Cabello</h3><ul><li>Nutre medios y puntas</li><li>Aporta brillo natural</li><li>Ayuda a controlar el encrespamiento</li><li>Puntas con aspecto más cuidado</li><li>Protege del secado tras sol, mar y secador</li></ul></div>
-      <div class="ben"><h3><img src="img/uso-rostro.svg" alt="">Piel del rostro</h3><ul><li>Hidrata y suaviza</li><li>Aspecto más luminoso</li><li>Ayuda a mantener la elasticidad</li><li>Rico en vitamina E, antioxidante natural</li><li>Textura ligera, se absorbe bien</li></ul></div>
-      <div class="ben"><h3><img src="img/uso-barba.svg" alt="">Barba</h3><ul><li>Suaviza la barba áspera</li><li>Nutre y aporta brillo</li><li>Hidrata la piel de debajo</li><li>Sin sensación grasa</li></ul></div>
-      <div class="ben"><h3><img src="img/uso-unas.svg" alt="">Uñas y cutículas</h3><ul><li>Cutículas más suaves</li><li>Uñas con aspecto más fuerte y cuidado</li><li>Ideal después de la manicura</li></ul></div>
-      <div class="ben"><h3><img src="img/uso-manos.svg" alt="">Manos y cuerpo</h3><ul><li>Suaviza manos y zonas secas (codos, talones)</li><li>Aceite de masaje sedoso</li><li>Un ritual de cuidado de pocos minutos</li></ul></div>
-      <div class="ben"><h3><img src="img/uso-salon.svg" alt="">En peluquería y estética</h3><ul><li>Acabado con brillo tras el peinado</li><li>Ritual de barba en barbería</li><li>Cuidado de cutículas en manicura</li><li>Precio especial para salones: escríbenos</li></ul></div>
+      <div class="ben"><h3>Cabello</h3><ul><li>Nutre medios y puntas</li><li>Aporta brillo natural</li><li>Ayuda a controlar el encrespamiento</li><li>Puntas con aspecto más cuidado</li><li>Protege del secado tras sol, mar y secador</li></ul></div>
+      <div class="ben"><h3>Piel del rostro</h3><ul><li>Hidrata y suaviza</li><li>Aspecto más luminoso</li><li>Ayuda a mantener la elasticidad</li><li>Rico en vitamina E, antioxidante natural</li><li>Textura ligera, se absorbe bien</li></ul></div>
+      <div class="ben"><h3>Barba</h3><ul><li>Suaviza la barba áspera</li><li>Nutre y aporta brillo</li><li>Hidrata la piel de debajo</li><li>Sin sensación grasa</li></ul></div>
+      <div class="ben"><h3>Uñas y cutículas</h3><ul><li>Cutículas más suaves</li><li>Uñas con aspecto más fuerte y cuidado</li><li>Ideal después de la manicura</li></ul></div>
+      <div class="ben"><h3>Manos y cuerpo</h3><ul><li>Suaviza manos y zonas secas (codos, talones)</li><li>Aceite de masaje sedoso</li><li>Un ritual de cuidado de pocos minutos</li></ul></div>
+      <div class="ben"><h3>En peluquería y estética</h3><ul><li>Acabado con brillo tras el peinado</li><li>Ritual de barba en barbería</li><li>Cuidado de cutículas en manicura</li><li>Precio especial para salones: escríbenos</li></ul></div>
     </div>
     <p style="margin-top:22px;font-size:.88rem;color:var(--olive-2)">Cosmético de uso externo. Resultados según el uso y el tipo de piel o cabello.</p>
   </div>
@@ -308,7 +308,7 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
 
 <section class="story">
   <div class="wrap">
-    <div class="photo square"><img src="img/trasera.webp" alt="Parte trasera de la botella de Zahra Elixir con ingredientes y modo de uso"></div>
+    <div class="photo square"><img src="img/foto-kasbah.webp" alt="Kasbah y palmera en el sur de Marruecos" loading="lazy"></div>
     <div>
       <p class="eyebrow">Quién está detrás</p>
       <h2>Una marca pequeña, hecha a mano en Tenerife</h2>
@@ -349,7 +349,7 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
 <!-- 8. BUY -->
 <section class="buy" id="comprar">
   <div class="wrap">
-    <div class="photo"><img src="img/producto.webp" alt="Zahra Elixir 30 ml, parte delantera y trasera de la etiqueta"></div>
+    <div class="photo"><img src="img/real-tres.webp" alt="Tres frascos reales de Zahra Elixir, 30 ml" loading="lazy"></div>
     <div>
       <p class="eyebrow" style="color:var(--gold)">Pedir</p>
       <h2>Haz tu pedido</h2>
@@ -457,6 +457,7 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
     <div>
       <h4>Zahra Elixir</h4>
       <p>Aceite cosmético de argán y semilla de higo chumbo. 30 ml. Hecho en Tenerife.</p>
+      <p style="margin-top:8px;font-size:.78rem;opacity:.8">Fotos de Marruecos y de uso: Unsplash (Siem, mana5280, Mónica Ballester, Mariia Horobets, CRYSTALWEED, Nathon Oski, Enecta, Erika Löwe). Fotos del frasco: Zahra Elixir.</p>
       <p style="margin-top:10px"><a id="ig" href="https://www.instagram.com/zahraelixir.official/" target="_blank" rel="noopener">Instagram</a> · <a id="fb" href="#" target="_blank" rel="noopener">Facebook</a> · <a id="wa-foot" href="#">WhatsApp</a></p>
     </div>
     <div>
