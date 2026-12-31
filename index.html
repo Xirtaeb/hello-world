@@ -40,7 +40,6 @@ section{padding:72px 0}
 .btn:hover{background:var(--terra-d);transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--olive);border:1.5px solid var(--olive);box-shadow:none}
 .btn.ghost:hover{background:var(--olive);color:#fff}
-.btn.wa{background:#2F7D4F;box-shadow:none}
 
 /* header */
 header{position:sticky;top:0;z-index:20;background:rgba(244,236,225,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(62,74,47,.08)}
@@ -315,7 +314,7 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
       <h2>Una marca pequeña, hecha a mano en Tenerife</h2>
       <blockquote>"Quería un aceite sencillo que pudiera usar de la cabeza a las uñas, con ingredientes que se pudieran contar con los dedos de una mano."</blockquote>
       <p>Soy Andrea. Zahra es un nombre árabe que evoca la flor y la luz. Elegí el argán y la semilla de higo chumbo por su tradición en el cuidado de la belleza en el norte de África, y los mezclé en una proporción fija, documentada en su informe de seguridad. Cada botella lleva su número de lote.</p>
-      <p style="margin-top:16px"><a class="btn wa" id="wa-story" href="#">Escríbeme por WhatsApp</a></p>
+      <p style="margin-top:16px"><a class="btn" href="https://ig.me/m/zahraelixir.official" target="_blank" rel="noopener">Escríbeme por Instagram</a></p>
     </div>
   </div>
 </section>
@@ -459,7 +458,7 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
       <h4>Zahra Elixir</h4>
       <p>Aceite cosmético de argán y semilla de higo chumbo. 30 ml. Hecho en Tenerife.</p>
       <p style="margin-top:8px;font-size:.78rem;opacity:.8">Fotos de Marruecos y de uso: Unsplash (Annie Spratt, H&amp;CO, mana5280, Mónica Ballester, Mariia Horobets, CRYSTALWEED, Nathon Oski, Enecta, Erika Löwe). Fotos del frasco: Zahra Elixir.</p>
-      <p style="margin-top:10px"><a id="ig" href="https://www.instagram.com/zahraelixir.official/" target="_blank" rel="noopener">Instagram</a> · <a id="fb" href="#" target="_blank" rel="noopener">Facebook</a> · <a id="wa-foot" href="#">WhatsApp</a></p>
+      <p style="margin-top:10px"><a id="ig" href="https://www.instagram.com/zahraelixir.official/" target="_blank" rel="noopener">Instagram</a> · <a id="fb" href="#" target="_blank" rel="noopener">Facebook</a></p>
     </div>
     <div>
       <h4>Contacto</h4>
@@ -524,7 +523,6 @@ dialog .close{float:right;background:none;border:0;font-size:1.6rem;cursor:point
 const ORDER_URL = "https://ig.me/m/zahraelixir.official"; // Instagram direct message
 const STRIPE_LINK_1 = "";   // optional later: Stripe Payment Link for 1 bottle (18 €)
 const STRIPE_LINK_2 = "";   // optional later: Stripe Payment Link for 2 bottles (32 €)
-const WHATSAPP_NUMBER = ""; // international format without + or spaces, e.g. "34600111222"
 const FACEBOOK_URL = "https://www.facebook.com/share/1JBpkZDXfy/";    // your Facebook page, e.g. "https://www.facebook.com/zahraelixir"
 const MESSENGER_URL = "";   // e.g. "https://m.me/zahraelixir" (Messenger link to your page)
 const META_PIXEL_ID = "";   // from Meta Events Manager, e.g. "123456789012345"
@@ -536,8 +534,6 @@ const params = new URLSearchParams(location.search);
 const src = params.get("utm_source") || "web";
 function withRef(url){ if(!url) return url; const u = new URL(url); u.searchParams.set("client_reference_id", src.replace(/[^a-zA-Z0-9_-]/g,"").slice(0,40)); return u.toString(); }
 
-const waText = encodeURIComponent("Hola Andrea, quiero información sobre Zahra Elixir");
-const waUrl = WHATSAPP_NUMBER ? `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}` : null;
 
 // Offer cards pre-select the quantity in the order form
 ["buy-1","buy-2"].forEach(id=>{ const el=document.getElementById(id); el.addEventListener("click", ()=>{ document.getElementById("f-qty").value=el.dataset.qty; updTotal(); track("InitiateCheckout"); }); });
@@ -568,7 +564,6 @@ document.getElementById("order").addEventListener("submit", e=>{
   document.getElementById("f-next").value=new URL("gracias.html?o="+encodeURIComponent(id)+"&v="+PRICES[fq.value], location.href).href;
   track("Lead");
 });
-["wa-story","wa-foot"].forEach(id=>{ const el=document.getElementById(id); if(waUrl){el.href=waUrl;el.target="_blank";} else el.style.display = id==="wa-story" ? "none" : ""; });
 if(FACEBOOK_URL) document.getElementById("fb").href = FACEBOOK_URL; else document.getElementById("fb").style.display="none";
 const dmfb=document.getElementById("dm-fb"); if(MESSENGER_URL||FACEBOOK_URL){ dmfb.href = MESSENGER_URL||FACEBOOK_URL; } else dmfb.style.display="none";
 document.getElementById("dm-ig").addEventListener("click", ()=> track("Contact"));
