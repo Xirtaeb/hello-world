@@ -22,7 +22,7 @@ ol{text-align:left;color:#5B6646;padding-left:1.2em}
   <div class="rule"></div>
   <p>Hemos recibido tu pedido <b id="oid"></b>. Te llegará una copia por email.</p>
   <ol>
-    <li>Te escribimos en menos de 24 horas para confirmar la entrega y el pago (Bizum, transferencia o efectivo en mano).</li>
+    <li id="g-cuando">Te escribimos en menos de 24 horas para confirmar la entrega y el pago (Bizum, transferencia o efectivo en mano).</li>
     <li>Enviamos en 1–3 días laborables tras el pago, solo dentro de Canarias.</li>
     <li>Truco: empieza con 2 gotas en las puntas, con el pelo húmedo.</li>
   </ol>
@@ -52,5 +52,6 @@ if(localStorage.getItem("ze_consent")==="yes" && !sessionStorage.getItem("ze_cou
   }
 }
 </script>
+<script>if(Date.now() < Date.UTC(2027,0,11)){const e=document.getElementById("g-cuando"); e.textContent=e.textContent.replace("en menos de 24 horas","a partir del lunes 11 de enero");}</script>
 </body>
 </html>
